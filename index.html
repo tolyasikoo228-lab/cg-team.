@@ -1,113 +1,36 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071426">
-  <title>CG-TEAM — официальное сообщество</title>
-  <style>
-    :root{--bg:#06111f;--panel:#0b1c31;--panel2:#102943;--line:#1d3c59;--text:#edf7ff;--muted:#9bb2c8;--blue:#36b9ff;--cyan:#45e0d0;--gold:#f3c75b}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#12365a 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;overflow-x:hidden}
-    #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
-    .wrap{width:min(1120px,92%);margin:auto}.top{position:sticky;top:0;z-index:10;background:#06111fe8;backdrop-filter:blur(14px);border-bottom:1px solid #1c3852}
-    nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}.brand{font-weight:900;letter-spacing:2px;font-size:21px}.brand b{color:var(--cyan)}.links{display:flex;gap:20px;flex-wrap:wrap}.links a{color:var(--muted);text-decoration:none;font-size:14px}.links a:hover{color:white}
-    .hero{padding:90px 0 70px;position:relative}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(42px,8vw,82px);line-height:1.02;margin:14px 0}.hero h1 span{color:var(--blue)}.lead{max-width:650px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-    .btn{border:0;border-radius:12px;padding:12px 19px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:linear-gradient(110deg,var(--blue),var(--cyan));color:#04121e}.secondary{border:1px solid var(--line);background:#10243a;color:var(--text)}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
-    section{padding:52px 0}.section-title{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 24px}.stats,.cards,.members,.history{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat,.card,.member,.event,.formbox,.adminbox{background:linear-gradient(145deg,#102943dd,#091a2ddd);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 12px 40px #0002}.stat strong{font-size:32px;color:var(--cyan);display:block}.stat span,.muted{color:var(--muted)}.card h3,.member h3{margin:0 0 8px}.card p,.member p{margin:0;color:var(--muted)}.member{min-height:112px}.member small{color:var(--gold);font-weight:700}.founders{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.founder{border-color:#806a2d;background:linear-gradient(145deg,#302b1b,#10243a)}
-    .timeline{display:grid;gap:12px}.event{display:flex;gap:18px;align-items:flex-start}.time{color:var(--cyan);font-weight:900;min-width:52px}.formbox{max-width:720px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}label{font-weight:700;font-size:14px}input,textarea{width:100%;padding:12px 13px;border-radius:10px;border:1px solid #294965;background:#061525;color:white;font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--blue)}textarea{min-height:110px;resize:vertical}.notice{font-size:13px;color:var(--muted)}.status{margin-top:12px;color:var(--cyan);font-weight:700}
-    .adminbox{margin-top:20px}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.application{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:#08192a}.application p{margin:5px 0;color:var(--muted);overflow-wrap:anywhere}.tag{display:inline-block;border-radius:20px;padding:3px 9px;background:#183c53;color:var(--cyan);font-size:12px;font-weight:800}.danger{background:#5b202b;color:#fff}.ok{background:#164b3d;color:#d8fff2}
-    footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center}.decor{position:fixed;top:72px;left:0;right:0;height:18px;pointer-events:none;z-index:9;opacity:0;transition:.3s;background:repeating-linear-gradient(90deg,transparent 0 34px,#e6c45b 35px 38px,transparent 39px 70px)}body.christmas .decor{opacity:.9}.decor:after{content:"";display:block;width:100%;height:9px;margin-top:7px;background:radial-gradient(circle,#ffdf7b 0 3px,transparent 4px) 0 0/70px 9px}
-    .toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.tiny{font-size:12px;color:var(--muted)}
-    @media(max-width:700px){nav{align-items:flex-start;padding:14px 0;flex-direction:column}.links{gap:12px}.hero{padding:62px 0 45px}.stats,.cards,.members{grid-template-columns:1fr 1fr}.founders{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.event{gap:10px}.time{min-width:44px}}
-    @media(max-width:420px){.stats,.cards,.members{grid-template-columns:1fr}.hero h1{font-size:43px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>CG-TEAM — Official</title>
+<style>
+:root{--bg:#061222;--panel:#0d2038;--panel2:#102944;--blue:#168bff;--cyan:#31d5df;--gold:#ffd166;--text:#f4f8ff;--muted:#a9bad0;--line:#24415f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#123b64 0,#061222 58%);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.top{position:sticky;top:0;z-index:10;background:#061222eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}.brand{font-weight:900;letter-spacing:2px;font-size:21px}.brand span{color:var(--cyan)}.links{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:14px}.links a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 17px;border:1px solid #3475a8;border-radius:12px;background:linear-gradient(135deg,#147be0,#07529a);color:white;font-weight:750;cursor:pointer}.btn.secondary{background:#102944;border-color:#31516e}.btn.gold{background:linear-gradient(135deg,#d89a27,#93600d);border-color:#e8b94e;color:#fff}.hero{padding:82px 0 64px;text-align:center}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(42px,8vw,82px);line-height:1.04;margin:16px 0;background:linear-gradient(90deg,#fff,#6dd9ff,#ffd166);background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:650px;margin:0 auto 25px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.section{padding:54px 0}.section h2{text-align:center;font-size:clamp(27px,4vw,38px);margin:0 0 10px}.sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:650px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:linear-gradient(145deg,#102944,#0a1a2e);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 14px 40px #0002}.stat{text-align:center}.stat strong{display:block;font-size:32px;color:var(--cyan)}.stat span,.muted{color:var(--muted)}.members{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.member{padding:15px;border:1px solid var(--line);border-radius:13px;background:#0d2038;text-align:center;font-weight:700}.role{display:block;color:var(--gold);font-size:12px;font-weight:600}.timeline{max-width:760px;margin:auto}.event{border-left:2px solid var(--cyan);padding:0 0 22px 20px;margin-left:10px}.event b{color:var(--gold)}.form{max-width:650px;margin:auto}.field{display:grid;gap:6px;margin:13px 0}.field label{font-size:14px;color:#c6d6e8}.field input,.field textarea{width:100%;padding:13px;border-radius:11px;border:1px solid #31516e;background:#07182b;color:white;font:inherit;outline:none}.field input:focus,.field textarea:focus{border-color:var(--cyan)}textarea{min-height:110px;resize:vertical}.notice{font-size:13px;color:var(--muted)}.status{margin-top:12px;min-height:24px;color:var(--cyan)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-align:center}.admin{max-width:760px;margin:22px auto 0}.hidden{display:none!important}.appitem{border:1px solid var(--line);border-radius:12px;padding:15px;margin:10px 0;background:#07182b}.appitem p{margin:5px 0}.app-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8}.garland{display:none;position:fixed;top:0;left:0;right:0;height:22px;z-index:12;pointer-events:none;background:radial-gradient(circle at 5% 50%,#ff4d4d 0 4px,transparent 5px),radial-gradient(circle at 15% 50%,#ffd166 0 4px,transparent 5px),radial-gradient(circle at 25% 50%,#31d5df 0 4px,transparent 5px),radial-gradient(circle at 35% 50%,#8cff8c 0 4px,transparent 5px),radial-gradient(circle at 45% 50%,#ff4d4d 0 4px,transparent 5px),radial-gradient(circle at 55% 50%,#ffd166 0 4px,transparent 5px),radial-gradient(circle at 65% 50%,#31d5df 0 4px,transparent 5px),radial-gradient(circle at 75% 50%,#8cff8c 0 4px,transparent 5px),radial-gradient(circle at 85% 50%,#ff4d4d 0 4px,transparent 5px),radial-gradient(circle at 95% 50%,#ffd166 0 4px,transparent 5px);filter:drop-shadow(0 0 5px #fff8)}body.christmas .garland{display:block}body.christmas .hero{background:radial-gradient(ellipse at 50% 0,#164a55aa,transparent 70%)}
+@media(max-width:760px){.links{display:none}.grid{grid-template-columns:1fr}.members{grid-template-columns:repeat(2,1fr)}.hero{padding:65px 0 45px}.section{padding:38px 0}}
+</style>
 </head>
 <body>
-  <canvas id="snow"></canvas><div class="decor"></div>
-  <header class="top"><div class="wrap"><nav>
-    <div class="brand">CG-<b>TEAM</b></div>
-    <div class="links"><a href="#about">О команде</a><a href="#members">Состав</a><a href="#history">История</a><a href="#join">Заявка</a></div>
-  </nav></div></header>
-  <main>
-    <div class="wrap hero">
-      <div class="eyebrow">Community • Gaming • Teamwork</div>
-      <h1>МЫ — <span>CG-TEAM</span></h1>
-      <p class="lead">Команда, которая прошла через распад, возвращение и новый этап. Мы помним начало, даже если не помним каждого.</p>
-      <div class="actions"><a class="btn primary" href="#join">Вступить в команду</a><a class="btn secondary" href="#members">Наш состав</a></div>
-      <div class="toolbar"><button class="btn secondary" id="snowToggle" type="button">Снег: включён</button><button class="btn secondary" id="christmasToggle" type="button">Новогоднее оформление</button></div>
-    </div>
-    <section id="about"><div class="wrap">
-      <h2 class="section-title">О команде</h2><p class="sub">CG-TEAM — наше сообщество и общая история.</p>
-      <div class="stats">
-        <div class="stat"><strong>02.06.2026</strong><span>Дата основания</span></div>
-        <div class="stat"><strong>7</strong><span>Участников сейчас</span></div>
-        <div class="stat"><strong>2</strong><span>Основателя</span></div>
-      </div>
-      <div class="cards" style="margin-top:14px">
-        <article class="card"><h3>Наша цель</h3><p>Развиваться вместе, поддерживать друг друга и создавать сильное игровое сообщество.</p></article>
-        <article class="card"><h3>Наш принцип</h3><p>Команда держится не только на победах, но и на людях, которые остаются рядом.</p></article>
-        <article class="card"><h3>Наш путь</h3><p>Мы начинали с идеи, пережили паузу и вернулись, чтобы продолжить историю.</p></article>
-      </div>
-    </div></section>
-    <section id="members"><div class="wrap">
-      <h2 class="section-title">Состав команды</h2><p class="sub">Текущие участники CG-TEAM.</p>
-      <div class="members">
-        <article class="member"><h3>Tolyasik24k</h3><small>CO-FOUNDER</small></article>
-        <article class="member"><h3>Chicken55k</h3><small>CO-FOUNDER</small></article>
-        <article class="member"><h3>Misha227k</h3><p>Участник</p></article>
-        <article class="member"><h3>Grig35k</h3><p>Участник</p></article>
-        <article class="member"><h3>Сталкер</h3><p>Участник</p></article>
-        <article class="member"><h3>Compot45k</h3><p>Участник</p></article>
-        <article class="member"><h3>Wwixon</h3><p>Участник</p></article>
-      </div>
-    </div></section>
-    <section id="founders"><div class="wrap">
-      <h2 class="section-title">Основатели</h2><p class="sub">Равный статус и общая идея.</p>
-      <div class="founders"><article class="card founder"><h3>Tolyasik24k</h3><p>CO-FOUNDER</p></article><article class="card founder"><h3>Chicken55k</h3><p>CO-FOUNDER</p></article></div>
-    </div></section>
-    <section id="history"><div class="wrap">
-      <h2 class="section-title">История CG-TEAM</h2><p class="sub">Ключевые моменты нашего пути.</p>
-      <div class="timeline">
-        <div class="event"><div class="time">17:39</div><div><b>Появилась идея</b><div class="muted">Chicken55k предложил создать команду.</div></div></div>
-        <div class="event"><div class="time">17:40</div><div><b>Первое согласие</b><div class="muted">Tolyasik24k поддержал идею.</div></div></div>
-        <div class="event"><div class="time">17:41</div><div><b>Выбрано название</b><div class="muted">Команда получила имя CG-TEAM.</div></div></div>
-        <div class="event"><div class="time">17:48</div><div><b>Появился логотип</b><div class="muted">У команды появился свой визуальный стиль.</div></div></div>
-        <div class="event"><div class="time">20.08</div><div><b>Большая пауза</b><div class="muted">Команда распалась, а часть участников разошлась.</div></div></div>
-        <div class="event"><div class="time">06.09</div><div><b>Возвращение</b><div class="muted">Tolyasik24k вернулся.</div></div></div>
-        <div class="event"><div class="time">07.09</div><div><b>CG-TEAM восстановлена</b><div class="muted">Начался новый этап истории.</div></div></div>
-      </div>
-      <p class="tiny">Основана 2 июня 2026 года, по красноярскому времени.</p>
-    </div></section>
-    <section id="join"><div class="wrap">
-      <h2 class="section-title">Заявка в CG-TEAM</h2><p class="sub">Заполни форму. Заявка сохранится в нашей базе.</p>
-      <form class="formbox" id="applyForm">
-        <div class="formgrid">
-          <div class="field"><label for="nickname">Игровой ник</label><input id="nickname" name="nickname" maxlength="40" required placeholder="Твой ник"></div>
-          <div class="field"><label for="age">Возраст</label><input id="age" name="age" type="number" min="10" max="99" required placeholder="Например, 16"></div>
-          <div class="field full"><label for="reason">Почему хочешь вступить?</label><textarea id="reason" name="reason" maxlength="1000" required placeholder="Расскажи немного о себе..."></textarea></div>
-          <div class="field full"><label for="telegram">Telegram username</label><input id="telegram" name="telegram" maxlength="40" placeholder="@username"></div>
-        </div>
-        <p class="notice">Отправляя заявку, ты соглашаешься передать эти данные администрации CG-TEAM для рассмотрения.</p>
-        <button class="btn primary" type="submit" id="submitBtn">Отправить заявку</button><div class="status" id="formStatus" role="status"></div>
-      </form>
-    </div></section>
-    <section id="admin"><div class="wrap">
-      <h2 class="section-title">Админ-панель</h2><p class="sub">Вход доступен только администратору.</p>
-      <div class="adminbox">
-        <button class="btn secondary" id="loginBtn">Войти через Google</button>
-        <button class="btn secondary" id="logoutBtn" hidden>Выйти</button>
-        <div id="adminStatus" class="status">Не выполнен вход.</div>
-        <div id="applications"></div>
-      </div>
-    </div></section>
-  </main>
-  <footer><div class="wrap">© 2026 CG-TEAM. Мы помним начало, даже если не помним каждого.</div></footer>
+<div class="garland"></div><canvas id="snow"></canvas>
+<header class="top"><div class="wrap nav"><a class="brand" href="#">CG<span>-</span>TEAM</a><nav class="links"><a href="#about">О команде</a><a href="#members">Состав</a><a href="#history">История</a><a href="#join">Заявка</a></nav><button class="btn secondary" id="holidayBtn">🎄 Новый год: выкл.</button></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">OFFICIAL TEAM WEBSITE</div><h1>CG-TEAM</h1><p>Команда, которая помнит своё начало, проходит испытания и продолжает двигаться вперёд.</p><div class="actions"><a class="btn" href="#join">Подать заявку</a><a class="btn secondary" href="#members">Наш состав</a></div></div></section>
+<section class="section wrap" id="about"><h2>О команде</h2><p class="sub">CG-TEAM — игровое сообщество, основанное 2 июня 2026 года в Красноярске.</p><div class="grid"><div class="card stat"><strong>02.06.2026</strong><span>Дата основания</span></div><div class="card stat"><strong>7</strong><span>Участников сейчас</span></div><div class="card stat"><strong>2</strong><span>Сооснователя</span></div></div></section>
+<section class="section wrap" id="members"><h2>Состав команды</h2><p class="sub">Текущие участники CG-TEAM</p><div class="members"><div class="member">Tolyasik24k<span class="role">CO-FOUNDER</span></div><div class="member">Chicken55k<span class="role">CO-FOUNDER</span></div><div class="member">Misha227k</div><div class="member">Grig35k</div><div class="member">Сталкер</div><div class="member">Compot45k</div><div class="member">Wwixon</div></div></section>
+<section class="section wrap" id="history"><h2>Наша история</h2><p class="sub">Мы помним начало, даже если не помним каждого.</p><div class="card timeline"><div class="event"><b>2 июня 2026</b><br>17:39 — Chicken55k предложил создать команду.<br>17:40 — Tolyasik24k согласился.<br>17:41 — выбрано название CG-TEAM.<br>17:48 — появился логотип.</div><div class="event"><b>20 августа 2026</b><br>Команда пережила сложный период и распалась.</div><div class="event"><b>6–7 сентября 2026</b><br>Возвращение и восстановление CG-TEAM.</div></div></section>
+<section class="section wrap" id="join"><h2>Вступить в CG-TEAM</h2><p class="sub">Заполни заявку. Она появится в админ-панели команды.</p><form class="card form" id="applicationForm"><div class="field"><label for="nickname">Игровой ник</label><input id="nickname" name="nickname" maxlength="40" required></div><div class="field"><label for="age">Возраст</label><input id="age" name="age" type="number" min="10" max="99" required></div><div class="field"><label for="reason">Почему хочешь вступить?</label><textarea id="reason" name="reason" maxlength="1000" required></textarea></div><div class="field"><label for="telegram">Твой Telegram (@username)</label><input id="telegram" name="telegram" maxlength="40" placeholder="@username" required></div><button class="btn" type="submit">Отправить заявку</button><div class="notice">Отправляя заявку, ты соглашаешься передать указанные данные администрации CG-TEAM.</div><div class="status" id="formStatus"></div></form></section>
+<section class="section wrap"><h2>Админ-панель</h2><p class="sub">Вход для администрации</p><div class="card admin"><button class="btn" id="loginBtn">Войти через Google</button> <button class="btn secondary hidden" id="logoutBtn">Выйти</button><p class="notice" id="authStatus">Для просмотра заявок войди с почтой администратора.</p><div id="adminArea" class="hidden"><h3>Заявки</h3><div id="applicationsList" class="muted">Загрузка...</div></div></div></section>
+</main><footer><div class="wrap">© 2026 CG-TEAM · Основана 2 июня 2026</div></footer>
 <script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-  import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-  import { getFirestore, collection, addDoc, getDocs, query, orderBy, doc, updateDoc, deleteDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, collection, addDoc, query, orderBy, onSnapshot, doc, updateDoc, deleteDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-  const firebaseConfig = {
+const firebaseConfig = {
   apiKey: "AIzaSyDLhFMUSq4oNOHqrmRsZKd0iamNE0d0wYlQ",
   authDomain: "cg-team-bc547.firebaseapp.com",
   projectId: "cg-team-bc547",
@@ -115,221 +38,47 @@
   messagingSenderId: "866136875176",
   appId: "1:866136875176:web:c5f95d74e01c8f2d25a29d",
   measurementId: "G-MH2JRV3QR8"
-};  const ADMIN_EMAIL = "tolyasikoo228@gmail.com";
-  const app = initializeApp(firebaseConfig);
-  const auth = getAuth(app);
-  const db = getFirestore(app);
-  const provider = new GoogleAuthProvider();
-
-  const form = document.getElementById("applyForm");
-  const formStatus = document.getElementById("formStatus");
-  const submitBtn = document.getElementById("submitBtn");
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    submitBtn.disabled = true;
-    formStatus.textContent = "Отправляем заявку...";
-    const nickname = form.nickname.value.trim();
-    const age = Number(form.age.value);
-    const reason = form.reason.value.trim();
-    const telegram = form.telegram.value.trim();
-    if (!nickname || !Number.isInteger(age) || age < 10 || age > 99 || !reason) {
-      formStatus.textContent = "Проверь поля формы.";
-      submitBtn.disabled = false;
-      return;
-    }
-    try {
-      await addDoc(collection(db, "applications"), {
-        nickname, age, reason, telegram, status: "new", createdAt: serverTimestamp()
-      });
-      form.reset();
-      formStatus.textContent = "Заявка отправлена! Спасибо.";
-    } catch (err) {
-      console.error(err);
-      formStatus.textContent = "Не удалось отправить. Проверь настройки Firebase и подключение.";
-    } finally { submitBtn.disabled = false; }
+};
+const ADMIN_EMAIL="tolyasikoo228@gmail.com";
+const app=initializeApp(firebaseConfig), auth=getAuth(app), db=getFirestore(app);
+const $=id=>document.getElementById(id);
+let stopApplications=null;
+$("applicationForm").addEventListener("submit",async e=>{
+ e.preventDefault(); const f=e.currentTarget, status=$("formStatus"); status.textContent="Отправляем...";
+ const nickname=f.elements.nickname.value.trim(), age=Number(f.elements.age.value), reason=f.elements.reason.value.trim(), telegram=f.elements.telegram.value.trim();
+ if(!nickname||!reason||!telegram||!Number.isInteger(age)||age<10||age>99){status.textContent="Проверь заполнение полей.";return;}
+ try{await addDoc(collection(db,"applications"),{nickname,age,reason,telegram,status:"new",createdAt:serverTimestamp()});f.reset();status.textContent="Заявка отправлена! Спасибо."}
+ catch(err){console.error(err);status.textContent="Не удалось отправить. Проверьте настройки Firestore и правила доступа."}
+});
+$("loginBtn").onclick=async()=>{try{await signInWithPopup(auth,new GoogleAuthProvider())}catch(e){$("authStatus").textContent="Ошибка входа: "+e.code+" — "+e.message;console.error(e)}};
+$("logoutBtn").onclick=()=>signOut(auth);
+onAuthStateChanged(auth,user=>{
+ if(stopApplications){stopApplications();stopApplications=null}
+ $("adminArea").classList.add("hidden");$("logoutBtn").classList.add("hidden");$("loginBtn").classList.remove("hidden");
+ if(!user){$("authStatus").textContent="Для просмотра заявок войди с почтой администратора.";return}
+ if(user.email!==ADMIN_EMAIL){$("authStatus").textContent="Вошёл аккаунт "+user.email+". Доступ к панели запрещён.";return}
+ $("authStatus").textContent="Администратор: "+user.email;$("loginBtn").classList.add("hidden");$("logoutBtn").classList.remove("hidden");$("adminArea").classList.remove("hidden");
+ stopApplications=onSnapshot(query(collection(db,"applications"),orderBy("createdAt","desc")),snap=>{
+  const list=$("applicationsList");list.innerHTML="";
+  if(snap.empty){list.textContent="Пока заявок нет.";return}
+  snap.forEach(s=>{const a=s.data(),el=document.createElement("article");el.className="appitem";
+   const add=(tag,txt)=>{const n=document.createElement(tag);n.textContent=txt;el.appendChild(n)};
+   add("strong",a.nickname+" · "+a.age+" лет");add("p","Telegram: "+a.telegram);add("p","Причина: "+a.reason);add("p","Статус: "+(a.status||"new"));
+   const actions=document.createElement("div");actions.className="app-actions";
+   [["Принять","accepted"],["Отклонить","rejected"]].forEach(([label,value])=>{const b=document.createElement("button");b.className="btn secondary";b.textContent=label;b.onclick=()=>updateDoc(doc(db,"applications",s.id),{status:value});actions.appendChild(b)});
+   const del=document.createElement("button");del.className="btn gold";del.textContent="Удалить";del.onclick=()=>{if(confirm("Удалить заявку?"))deleteDoc(doc(db,"applications",s.id))};actions.appendChild(del);el.appendChild(actions);list.appendChild(el);
   });
-
-  const loginBtn = document.getElementById("loginBtn");
-  const logoutBtn = document.getElementById("logoutBtn");
-  const adminStatus = document.getElementById("adminStatus");
-  const applications = document.getElementById("applications");
-  loginBtn.addEventListener("click", async () => {
-    try { await signInWithPopup(auth, provider); }
-    catch (err) { console.error(err); adminStatus.textContent = "Ошибка входа: " + err.message; }
-  });
-  logoutBtn.addEventListener("click", () => signOut(auth));
-  onAuthStateChanged(auth, async (user) => {
-    applications.innerHTML = "";
-    if (!user) {
-      loginBtn.hidden = false; logoutBtn.hidden = true;
-      adminStatus.textContent = "Не выполнен вход.";
-      return;
-    }
-    if (user.email !== ADMIN_EMAIL) {
-      adminStatus.textContent = "Этот Google-аккаунт не имеет доступа к панели.";
-      loginBtn.hidden = true; logoutBtn.hidden = false;
-      return;
-    }
-    loginBtn.hidden = true; logoutBtn.hidden = false;
-    adminStatus.textContent = "Вы вошли как " + user.email;
-    await loadApplications();
-  });
-
-  async function loadApplications() {
-    applications.innerHTML = "<p class='muted'>Загружаем заявки...</p>";
-    try {
-      const q = query(collection(db, "applications"), orderBy("createdAt", "desc"));
-      const snap = await getDocs(q);
-      applications.innerHTML = "";
-      if (snap.empty) { applications.innerHTML = "<p class='muted'>Заявок пока нет.</p>"; return; }
-      snap.forEach((item) => {
-        const a = item.data();
-        const el = document.createElement("article");
-        el.className = "application";
-        const title = document.createElement("h3"); title.textContent = a.nickname || "Без ника";
-        const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = a.status || "new";
-        const age = document.createElement("p"); age.textContent = "Возраст: " + (a.age ?? "—");
-        const tg = document.createElement("p"); tg.textContent = "Telegram: " + (a.telegram || "не указан");
-        const reason = document.createElement("p"); reason.textContent = "О себе: " + (a.reason || "");
-        const actions = document.createElement("div"); actions.className = "admin-actions";
-        const accept = document.createElement("button"); accept.className = "btn ok"; accept.textContent = "Принять";
-        accept.onclick = () => changeStatus(item.id, "accepted");
-        const reject = document.createElement("button"); reject.className = "btn secondary"; reject.textContent = "Отклонить";
-        reject.onclick = () => changeStatus(item.id, "rejected");
-        const remove = document.createElement("button"); remove.className = "btn danger"; remove.textContent = "Удалить";
-        remove.onclick = () => removeApplication(item.id);
-        actions.append(accept, reject, remove); el.append(title, tag, age, tg, reason, actions); applications.append(el);
-      });
-    } catch (err) {
-      console.error(err);
-      applications.innerHTML = "<p class='muted'>Не удалось загрузить заявки. Проверь Firestore Rules и базу данных.</p>";
-    }
-  }
-  async function changeStatus(id, status) {
-    try { await updateDoc(doc(db, "applications", id), {status}); await loadApplications(); }
-    catch (err) { alert("Не удалось изменить статус: " + err.message); }
-  }
-  async function removeApplication(id) {
-    if (!confirm("Удалить эту заявку?")) return;
-    try { await deleteDoc(doc(db, "applications", id)); await loadApplications(); }
-    catch (err) { alert("Не удалось удалить: " + err.message); }
-  }
-
-  // Реалистичный процедурный снег: частицы разных размеров, глубины и скорости.
-  const canvas = document.getElementById("snow"), ctx = canvas.getContext("2d");
-  let flakes = [], snowOn = true, wind = 0, w = 0, h = 0;
-  function resize() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    w = window.innerWidth; h = window.innerHeight;
-    canvas.width = w * dpr; canvas.height = h * dpr;
-    canvas.style.width = w + "px"; canvas.style.height = h + "px";
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    flakes = Array.from({length: Math.min(150, Math.floor(w / 7))}, () => ({
-      x: Math.random()*w, y: Math.random()*h, r: .7+Math.random()*2.2,
-      speed: .5+Math.random()*1.7, drift: -.35+Math.random()*.7,
-      alpha: .25+Math.random()*.65, spin: Math.random()*Math.PI
-    }));
-  }
-  function drawSnow() {
-    ctx.clearRect(0,0,w,h);
-    if (snowOn) {
-      for (const f of flakes) {
-        f.y += f.speed; f.x += f.drift + wind;
-        f.spin += .008;
-        if (f.y > h+5) { f.y=-5; f.x=Math.random()*w; }
-        if (f.x > w+5) f.x=-5; if (f.x < -5) f.x=w+5;
-        ctx.save(); ctx.translate(f.x,f.y); ctx.rotate(f.spin);
-        ctx.strokeStyle = `rgba(230,246,255,${f.alpha})`; ctx.lineWidth=.65;
-        ctx.beginPath();
-        for(let i=0;i<6;i++){ctx.moveTo(0,0);ctx.lineTo(0,-f.r*2.2);ctx.rotate(Math.PI/3);}
-        ctx.stroke(); ctx.restore();
-      }
-    }
-    wind = Math.sin(Date.now()/4200)*.22;
-    requestAnimationFrame(drawSnow);
-  }
-  window.addEventListener("resize", resize); resize(); drawSnow();
-  document.getElementById("snowToggle").onclick = (e) => {
-    snowOn = !snowOn; e.currentTarget.textContent = "Снег: " + (snowOn ? "включён" : "выключен");
-  };
-  document.getElementById("christmasToggle").onclick = () => document.body.classList.toggle("christmas");
+ },err=>{$("applicationsList").textContent="Ошибка загрузки: "+err.message});
+});
 </script>
-  <style>
-    .secret-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,18px);opacity:0;pointer-events:none;z-index:30;background:#102943;border:1px solid #45e0d0;color:#efffff;padding:13px 18px;border-radius:14px;box-shadow:0 12px 40px #0009;text-align:center;max-width:90%;transition:.25s}
-    .secret-toast.show{opacity:1;transform:translate(-50%,0)}
-    .secret-modal{position:fixed;inset:0;z-index:29;display:none;place-items:center;background:#020914d9;padding:20px;backdrop-filter:blur(8px)}
-    .secret-modal.show{display:grid}.secret-card{width:min(520px,100%);background:linear-gradient(145deg,#102943,#071426);border:1px solid #45e0d0;border-radius:20px;padding:26px;box-shadow:0 20px 70px #000b}
-    .secret-card h2{color:#45e0d0;margin-top:0}.secret-card p{color:#b6cadd}.secret-close{float:right;background:#183c53;color:white;border:0;border-radius:9px;padding:7px 11px;cursor:pointer}
-    .brand{cursor:pointer;user-select:none}
-  </style>
-  <div class="secret-toast" id="secretToast" aria-live="polite"></div>
-  <div class="secret-modal" id="secretModal" role="dialog" aria-modal="true" aria-labelledby="secretTitle">
-    <div class="secret-card">
-      <button class="secret-close" id="secretClose" type="button">Закрыть ✕</button>
-      <div class="eyebrow">CLASSIFIED • CG-TEAM</div>
-      <h2 id="secretTitle">Ты нашёл секрет!</h2>
-      <p>2 июня 2026 года. 17:41. Одно название стало началом большой истории.</p>
-      <p><b>«Мы помним начало, даже если не помним каждого».</b></p>
-      <p class="tiny">Секретный архив № 007 · Доступ открыт</p>
-    </div>
-  </div>
-  <script>
-    (() => {
-      const toast = document.getElementById('secretToast');
-      const modal = document.getElementById('secretModal');
-      let toastTimer, logoClicks = 0, logoTimer;
-      function notify(message) {
-        toast.textContent = message;
-        toast.classList.add('show');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
-      }
-      function openSecret() { modal.classList.add('show'); }
-      document.querySelector('.brand')?.addEventListener('click', () => {
-        logoClicks++;
-        clearTimeout(logoTimer);
-        logoTimer = setTimeout(() => logoClicks = 0, 1800);
-        if (logoClicks >= 7) {
-          logoClicks = 0;
-          openSecret();
-        }
-      });
-      document.getElementById('secretClose')?.addEventListener('click', () => modal.classList.remove('show'));
-      modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('show'); });
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape') modal.classList.remove('show');
-      });
-
-      // Секретная последовательность: ↑ ↑ ↓ ↓ ← → ← → B A
-      const code = ['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];
-      let entered = [];
-      document.addEventListener('keydown', e => {
-        if (e.target && ['INPUT','TEXTAREA'].includes(e.target.tagName)) return;
-        entered.push(e.key.length === 1 ? e.key.toLowerCase() : e.key);
-        entered = entered.slice(-code.length);
-        if (entered.join('|') === code.join('|')) {
-          entered = [];
-          notify('Секретная комбинация активирована! ✨');
-          document.body.classList.toggle('christmas');
-          if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-            document.body.animate([{filter:'brightness(1)'},{filter:'brightness(1.7)'},{filter:'brightness(1)'}],{duration:700});
-          }
-        }
-      });
-
-      // Нажми на дату основания в статистике три раза.
-      const founded = document.querySelector('.stat strong');
-      let dateClicks = 0;
-      founded?.addEventListener('click', () => {
-        dateClicks++;
-        if (dateClicks >= 3) {
-          dateClicks = 0;
-          notify('02.06.2026 — здесь всё началось. 💠');
-        }
-      });
-      if (founded) founded.style.cursor = 'pointer';
-    })();
-  </script>
-
-</body>
-</html>
+<script>
+const holidayBtn=document.getElementById("holidayBtn");
+function setHoliday(on){document.body.classList.toggle("christmas",on);holidayBtn.textContent=on?"🎄 Новый год: вкл.":"🎄 Новый год: выкл.";try{localStorage.setItem("cgHoliday",on?"1":"0")}catch(e){}}
+let holiday=false;try{holiday=localStorage.getItem("cgHoliday")==="1"}catch(e){}setHoliday(holiday);
+holidayBtn.addEventListener("click",()=>setHoliday(!document.body.classList.contains("christmas")));
+const canvas=document.getElementById("snow"),ctx=canvas.getContext("2d");let w=0,h=0,flakes=[];
+function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+"px";canvas.style.height=innerHeight+"px";flakes=Array.from({length:Math.min(125,Math.floor(innerWidth/7))},()=>({x:Math.random()*w,y:Math.random()*h,r:(1+Math.random()*2.5)*devicePixelRatio,v:(.5+Math.random()*1.4)*devicePixelRatio,drift:(Math.random()-.5)*.45*devicePixelRatio,phase:Math.random()*6.28}))}
+function draw(){ctx.clearRect(0,0,w,h);for(const f of flakes){f.y+=f.v;f.x+=f.drift+Math.sin(f.phase+=.01)*.18*devicePixelRatio;if(f.y>h+8){f.y=-8;f.x=Math.random()*w}if(f.x<0)f.x=w;if(f.x>w)f.x=0;ctx.save();ctx.translate(f.x,f.y);ctx.strokeStyle="rgba(235,247,255,.8)";ctx.lineWidth=Math.max(.6,f.r*.35);ctx.beginPath();for(let i=0;i<6;i++){ctx.rotate(Math.PI/3);ctx.moveTo(0,0);ctx.lineTo(0,f.r*2.2);ctx.moveTo(0,f.r*1.35);ctx.lineTo(-f.r*.45,f.r*1.75);ctx.moveTo(0,f.r*1.35);ctx.lineTo(f.r*.45,f.r*1.75)}ctx.stroke();ctx.restore()}requestAnimationFrame(draw)}
+addEventListener("resize",resize);resize();draw();
+</script>
+</body></html>
