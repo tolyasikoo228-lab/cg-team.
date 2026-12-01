@@ -108,15 +108,14 @@
   import { getFirestore, collection, addDoc, getDocs, query, orderBy, doc, updateDoc, deleteDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
   const firebaseConfig = {
-    apiKey: "AIzaSyDLhFMUSq4oNOHqrmRsZKd0iamNE0dYlQ",
-    authDomain: "cg-team-bc547.firebaseapp.com",
-    projectId: "cg-team-bc547",
-    storageBucket: "cg-team-bc547.firebasestorage.app",
-    messagingSenderId: "866136875176",
-    appId: "1:866136875176:web:c5f95d74e01c8f2d25a29d",
-    measurementId: "G-MH2JRV3QR8"
-  };
-  const ADMIN_EMAIL = "tolyasikoo228@gmail.com";
+  apiKey: "AIzaSyDLhFMUSq4oNOHqrmRsZKd0iamNE0d0wYlQ",
+  authDomain: "cg-team-bc547.firebaseapp.com",
+  projectId: "cg-team-bc547",
+  storageBucket: "cg-team-bc547.firebasestorage.app",
+  messagingSenderId: "866136875176",
+  appId: "1:866136875176:web:c5f95d74e01c8f2d25a29d",
+  measurementId: "G-MH2JRV3QR8"
+};  const ADMIN_EMAIL = "tolyasikoo228@gmail.com";
   const app = initializeApp(firebaseConfig);
   const auth = getAuth(app);
   const db = getFirestore(app);
